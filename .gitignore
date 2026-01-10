@@ -1,0 +1,10 @@
+node_modules/
+build/
+tmp/
+.env
+.env.backup
+*.log
+.DS_Store
+
+# Keep .env.example in version control
+!.env.example
